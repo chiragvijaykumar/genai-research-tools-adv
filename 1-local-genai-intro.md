@@ -1,89 +1,174 @@
 ---
 layout: default
 title: 1 - Local GenAI - Getting Started
-nav_order: 5
+nav_order: 3
 parent: Workshop Activities
-customjs: http://code.jquery.com/jquery-1.4.2.min.js
---- 
+---
 
-# GPT4All on Your Laptop & Test It
-<img src="images/1-gpt4all-animation.gif" style="float:right;width:520px;" alt="GPT4All in action!">
-If you have any questions or get stuck as you work through this GPT4All exercise, please ask the instructor for assistance.  Have fun!
+# Install GPT4All and Test a Local Language Model
 
-## Installing GPT4All on Your Laptop
-GPT4All is "a free-to-use, locally running, privacy-aware Large Language Model (LLM) chatbot" ([GPT4All](https://gpt4all.io/index.html){:target="_blank"}, 2024). GPT4All combined with a downloadable large language model can:
-- Answer questions about the world
-- Help you as a personal writing assistant
-- Understand documents and give you answers about their content
+![GPT4All in action](images/1-gpt4all-animation.gif)
 
-There are many reasons to use a local GenAI tool like GPT4All as an alternative to ChatGPT and other GenAI tools, including:
-- GPT4All is a completely offline application, so it can be used even if you don't have access to the internet.
-- Being offline also means that all the data you share with it stays on your computer, and GPT4All's creators can't see any of your data or prompts.
-- GPT4All allows you to query local documents in a folder that you specify on your laptop.
+In this activity you'll install GPT4All on your laptop, download a large language model, and run your first tests — comparing the results against what you already know to evaluate accuracy. You'll also install a second model and compare how the two handle the same prompts.
 
-> **Note**: GPT4All is not as capable as ChatGPT or other cloud-based GenAI tools, because it is limited by the speed of your computer. On the other hand, it is private, so if privacy is important for a task, then GPT4All might be a good tool choice.
+> **Why run AI locally?** A local model means your data, prompts, and outputs never leave your machine. No cloud server sees them. For researchers working with sensitive data, this changes what you can ethically do with AI — and what you need to disclose in an ethics application.
 
-Let's get started installing and using GPT4All for basic tasks!
+If you get stuck at any point, ask the instructor.
 
-1. **Download GPT4All** onto your laptop. Please select the link for your operating system:
-- [Mac Download](https://gpt4all.io/installers/gpt4all-installer-darwin.dmg){:target="_blank"}
-<br>-OR-
-- [Windows Download](https://gpt4all.io/installers/gpt4all-installer-win64.exe){:target="_blank"}
-8. **Install GPT4All** on your laptop:
-- **Mac Install**:
-  - After downloading the installer, double-click on it.
-  - Next, double-click on the _gpt4all-installer-darwin_ file and follow the installation instructions.
-  - If you have any problems with the installation process, please ask your instructor for assistance.
-- **Windows Install**: 
-  - After downloading the installer, double-click on it.
-  - Next, double-click on the _gpt4all-installer-win64_ file and follow the installation instructions.
-  - If you have any problems with the installation process, please ask your instructor for assistance.
+---
 
-## Install a Language Model into GPT4All
-Now we have _GPT4All_ installed on your laptop, we need to install a large language model before you can start asking it questions. There are a dozen or more models to choose from, but for now, we'll install one of the best overall models (as of Summer 2024) which is the _Llama 3 Instruct_ model. 
-<img src="images/1-find-models.png" style="float:right;width:280px;" alt="Find Models button">
-1. Click on the green **Find models** button to the right of the windows.
-2. Take a look at all the models available to download, and then click on the green **Install** button beside the _Llama 3.2 8B Instruct_ model description.
-> _Note: The download is quite large at 4.3GB so it may take a while for it to download. For this model, GPT4All recommends that your computer have at least 8GB of memory for your computer to run the model at a reasonable speed._ If you have any questions about this please ask your instructor.
-4. Once the model has finished downloading, click on the green **Chats** button on the left navigation bar. Next, you can get down to business and start testing the language model's accuracy and speed!
+## Learning goals
 
-## Test GPT4All's Accuracy & Speed
-1. Before we can start testing, we need to tell GPT4All that we want to use the _Llama 3 Instruct_ model:
-  - Click on the **Choose a model...** drop down box at the middle top of the window.
-  - Select **Llama 3.2 8B Instruct** model. Depending on the speed of your laptop it should take between take 10 to 60 seconds for the model to finish loading.
-<img src="images/1-select-model.png" style="width:800px;" alt="Select the large language model you want to use."><br>
-3. Let's test _GPT4All & Llama 3 Instruct_ with a generic prompt to start with. Copy and paste the following text into the Send a Message field and review the results:<br>
-```Why would someone want to attend the University of Victoria in Canada? Why might the university not be a good fit for someone? Provide citations.```<br>
-<img src="images/1-first-prompt2.png" style="width:800px;" alt="First prompt">
-  - How reasonable do the results look to you?
-  - Do you notice any significant omissions from the "not be a good fit" section? Housing availability? Cost of living?
-3. Now let's test GPT4All with something you know a lot about:
-- For Example, personal questions might be a good place to start if there was enough information on the public internet for the language models to train on: ```What is Rich McCue from the University of Victoria known for?```
-> Make sure to ask a question or two of your own, keeping in mind that it's best to ask about a topic that you know a lot about so that you can evaluate the accuracy of the results! 
-> - Maybe a question about your home town?
-> - Or a question about a recent research project that you've completed?
-  
-## Install and Test Another Language Model
-Let's try installing a second Language Model so that we can compare the results of the questions you've asked the _Llama 3 Instruct_ model with another model: 
-1. On the left navigation bar click on the green **Models** button.
-2. Click on the gree **Add Model** button on the top right of the screen.
-<img src="images/1-other-models.png" style="width:8000px;" alt="Download new Models">
-4. Scroll to find the **Nous Hermes 2 Mistral DPO** model, and then click on the green **Download** button to the right of the model description.
-> _Note: The download is quite large at 4.3GB so it may take a while for it to download. For this model, GPT4All recommends that your computer have at least 8GB of memory for your computer to run the model at a reasonable speed._ If you have any questions about this please ask your instructor.
-4. Once the model has finished downloading, click on the green **X** in the top right to close the "Discover and Download Models" window.
-5. Before we can start testing the new model, we need to tell GPT4All that we want to use the _Nous Hermes 2 Mistral DPO_ model:
-  - Click on the **Choose a model...** drop down box at the middle top of the window.
-  - Scroll down a ways and select **Nous Hermes 2 Mistral DPO** model. Depending on the speed of your laptop it should take between take 10 to 60 seconds for the model to finish loading.
-3. Let's test _GPT4All & Nous Hermes 2 Mistral DPO_ with a generic prompt to start with. Copy and paste the following text into the Send a Message field and review the results:<br>
-```Why would someone want to attend the University of Victoria in Canada? Why might the university not be a good fit for someone? Provide citations.```<br>
-<img src="images/1-first-prompt2.png" style="width:800px;" alt="First prompt">
-  - How reasonable do the results look to you?
-  - Do you notice any significant omissions from the "not be a good fit" section? 
-  - Are there any major differences from the _Llama 3 Instruct_ response? Is there any mention of **Cost of living or Housing availability**?
-3. Now let's test the _Nous Hermes 2 Mistral DPO_ model with something you know a lot about:
-- For Example, personal questions might be a good place to start if there was enough information on the public internet for the language models to train on: ```What is Rich McCue from the University of Victoria known for?```
-> Make sure to ask a question or two of your own, keeping in mind that it's best to ask about a topic that you know a lot about so that you can evaluate the accuracy of the results! 
-> - Maybe a question about your home town?
-> - Or a question about a recent research project that you've completed?
+By the end of this activity, you will be able to:
 
-[NEXT STEP: GenAI for Local Documents](2-local-docs.html){: .btn .btn-blue }
+* Install GPT4All and at least one large language model on your laptop.
+* Run a prompt and evaluate the response for **accuracy, omissions, and bias**.
+* Compare two different local models on the same prompt and explain the differences.
+* Describe the core **trade-off between local and cloud-based GenAI** for research purposes.
+
+---
+
+## 1) Install GPT4All
+
+1. Download GPT4All for your operating system:
+   * [Mac download](https://gpt4all.io/installers/gpt4all-installer-darwin.dmg)
+   * [Windows download](https://gpt4all.io/installers/gpt4all-installer-win64.exe)
+
+2. Install it:
+   * **Mac:** Double-click the downloaded `.dmg` file, then double-click `gpt4all-installer-darwin` and follow the prompts.
+   * **Windows:** Double-click the downloaded `.exe` file and follow the installation prompts.
+
+> If you run into any problems during installation, ask the instructor before moving on.
+
+---
+
+## 2) Download your first language model
+
+Now that GPT4All is installed, you need to download a language model before you can start prompting.
+
+1. Open GPT4All.
+2. Click the green **Find models** button on the right side of the window.
+3. Browse the available models. For this workshop we'll start with **Llama 3.2 8B Instruct** — one of the strongest models available at this size.
+4. Click the green **Install** button beside it.
+
+   ![Find Models button](images/1-find-models.png)
+
+> **Note:** The download is approximately 4.3GB and may take several minutes depending on your connection speed. GPT4All recommends at least 8GB of RAM to run this model at a usable speed. Ask the instructor if you have questions about your hardware.
+
+5. Once the download finishes, click the green **Chats** button in the left navigation bar.
+
+---
+
+## 3) Test the model's accuracy
+
+Before trusting any AI tool with your research, you need to understand where it succeeds and where it fails. The best way to do this is to ask questions you already know the answers to.
+
+**Step 1 — A general knowledge test**
+
+1. Click the **Choose a model…** dropdown at the top of the window and select **Llama 3.2 8B Instruct**. Wait 10–60 seconds for it to load.
+
+   ![Select the large language model](images/1-select-model.png)
+
+2. Paste this prompt and review the response:
+```
+Why would someone want to attend the University of Victoria in Canada?
+Why might the university not be a good fit for someone?
+Provide citations for your claims.
+```
+
+   ![First prompt](images/1-first-prompt2.png)
+
+3. Evaluate the response using this checklist:
+
+   | Question | Your observation |
+   |---|---|
+   | Are the stated benefits accurate? | |
+   | Does the "not a good fit" section mention housing costs and availability? | |
+   | Are any of the citations real and verifiable? | |
+   | What is missing that you would expect to see? | |
+
+> **Key insight:** Local models often struggle with citations — they may invent plausible-sounding references that don't exist. This is a hallucination. Note how often it happens here.
+
+**Step 2 — A topic you know well**
+
+Ask a question about your own research area, home town, or a project you've completed. Pick something where you can personally evaluate the accuracy of the answer.
+```
+[Write your own question here about a topic you know well]
+```
+
+After reading the response, ask yourself:
+* What did it get right?
+* What did it get wrong or miss entirely?
+* Would you have caught those errors if you didn't already know the topic?
+
+> **Badge evidence:** Save a screenshot of this response with your written evaluation notes beside it.
+
+---
+
+## 4) Install and compare a second model
+
+Different models have different strengths. Installing a second model lets you compare outputs side by side — a habit worth building before relying on any single model for research.
+
+1. Click the green **Models** button in the left navigation bar.
+2. Click **Add Model** in the top right.
+
+   ![Download new Models](images/1-other-models.png)
+
+3. Find **Nous Hermes 2 Mistral DPO** and click **Download**.
+
+> **Note:** This is another 4.3GB download. While it downloads, continue reading the comparison framework below.
+
+4. Once downloaded, close the model discovery window.
+5. Switch to the **Nous Hermes 2 Mistral DPO** model using the dropdown at the top.
+6. Run the **exact same University of Victoria prompt** from Step 1 again.
+
+**Compare the two responses:**
+
+| Criterion | Llama 3.2 8B Instruct | Nous Hermes 2 Mistral DPO |
+|---|---|---|
+| Accuracy of benefits listed | | |
+| Mentions housing / cost of living? | | |
+| Citation quality | | |
+| Tone and detail level | | |
+| Speed on your machine | | |
+
+> **Reflection:** Which model performed better for this task? Is "better" always the same thing, or does it depend on what you're trying to do?
+
+---
+
+## 5) Understand the local vs. cloud trade-off
+
+Now that you've seen what a local model can do, it's worth being clear-eyed about what it can't do.
+
+**Run this prompt on GPT4All:**
+```
+What are the most significant limitations of running a large language
+model locally on a consumer laptop compared to using a cloud-based
+model like GPT-4 or Claude? Be specific about memory, speed,
+knowledge cutoff, and accuracy.
+```
+
+Then ask the same question in a cloud tool (Copilot, ChatGPT, or Claude) and compare the answers.
+
+> **Reflection:** Does the local model give an honest assessment of its own limitations? What does that tell you about using it for self-evaluation tasks in research?
+
+---
+
+## Self-check (2 min)
+
+* Can you explain in one sentence why a researcher might prefer GPT4All over ChatGPT for a specific task?
+* Did you find at least **one factual error or hallucination** in the model's output?
+* Did you compare **two models** on the same prompt?
+* Do you know how to switch between models in GPT4All?
+
+---
+
+## Badge evidence
+
+Save a screenshot of:
+1. Your "topic you know well" prompt and response, with a note identifying at least one error or omission.
+2. Your completed comparison table from Section 4.
+
+---
+
+[NEXT STEP: GenAI for Local Documents](2-local-docs.html)
